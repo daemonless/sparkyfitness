@@ -17,19 +17,8 @@ Self-hosted privacy-first fitness tracker on FreeBSD.
 | **Source** | [https://github.com/CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) |
 | **Website** | [https://github.com/CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
-## Parts
-
-| Service | Image | Role | |
-|---|---|---|---|
-| **sparkyfitness** | `ghcr.io/daemonless/sparkyfitness:${SPARKYFITNESS_TAG:-latest}` |  | [docs](https://github.com/daemonless/sparkyfitness) |
-| **sparkyfitness-db** | `ghcr.io/daemonless/postgres:18` |  | [docs](https://github.com/daemonless/postgres) |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -247,6 +236,21 @@ Save the files above, then run `appjail-director up`.
 
 
 
+### Fjord
+
+Install and manage **SparkyFitness** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install sparkyfitness
+```
+
+## Parts
+
+| Service | Image | Role | |
+|---|---|---|---|
+| **sparkyfitness** | `ghcr.io/daemonless/sparkyfitness:${SPARKYFITNESS_TAG:-latest}` |  | [docs](https://github.com/daemonless/sparkyfitness) |
+| **sparkyfitness-db** | `ghcr.io/daemonless/postgres:18` |  | [docs](https://github.com/daemonless/postgres) |
+
 ## Parameters
 
 ### Environment Variables
@@ -280,6 +284,11 @@ Save the files above, then run `appjail-director up`.
 |------|-------------|
 | `/app/server/uploads` | User-uploaded files (profile pictures, exercise images) |
 | `/app/server/backup` | Server backup data |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
