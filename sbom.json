@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T09:53:54Z",
+  "generated": "2026-12-20T10:34:18Z",
   "image": "sparkyfitness",
   "tags": {
     "latest": {
       "app_version": "v1.13.2",
       "arch": "amd64",
-      "generated": "2026-12-06T09:52:33Z",
+      "generated": "2026-12-20T10:32:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -182,7 +182,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -317,7 +317,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -389,21 +389,21 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_1,3"
+            "version": "1.30.9_1,3"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
