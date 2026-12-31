@@ -25,11 +25,7 @@ RUN corepack enable && corepack prepare pnpm@10.33.4 --activate
 # Clone latest release
 WORKDIR /build
 RUN --mount=type=secret,id=github_token \
-    GITHUB_TOKEN=$(cat /run/secrets/github_token 2>/dev/null || echo ""); \
-    if [ -n "${GITHUB_TOKEN}" ]; then \
-      export HTTP_AUTH="basic:*:x-access-token:${GITHUB_TOKEN}"; \
-    fi && \
-    VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r '.tag_name') && \
+    VERSION=$(daemonless fetch --jq '.tag_name' "${UPSTREAM_URL}") && \
     echo "Resolved VERSION=$VERSION" && \
     git clone --depth 1 --branch ${VERSION} \
       https://github.com/CodeWithCJ/SparkyFitness.git . && \
@@ -80,7 +76,7 @@ LABEL org.opencontainers.image.title="SparkyFitness" \
       org.opencontainers.image.licenses="NOASSERTION" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Productivity & Docs" \
       io.daemonless.port="3004" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
       io.daemonless.upstream-url="${UPSTREAM_URL}" \

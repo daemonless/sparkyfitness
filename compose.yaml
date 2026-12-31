@@ -4,7 +4,7 @@ x-daemonless:
   class: "service"
   title: "SparkyFitness"
   icon: ":material-heart-pulse:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Self-hosted privacy-first fitness tracker on FreeBSD."
   upstream_url: "https://github.com/CodeWithCJ/SparkyFitness"
   web_url: "https://github.com/CodeWithCJ/SparkyFitness"
